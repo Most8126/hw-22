@@ -1,0 +1,115 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+@font-face {
+	font-family: 'Montserrat';
+	src: url('./fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+body {
+	font-family: 'Montserrat', sans-serif;
+}
+
+.header {
+	background: #34afe0;
+	background: linear-gradient(90deg, rgba(52, 175, 224, 1) 0%, rgba(87, 199, 133, 1) 52%, rgba(237, 221, 83, 1) 100%);
+	color: white;
+	padding: 60px 40px;
+	text-align: center;
+	position: relative;
+}
+
+.header h2 {
+	font-size: 28px;
+	font-weight: bold;
+	margin-bottom: 30px;
+}
+
+input {
+	border: none;
+	border-radius: 10px;
+	padding: 10px;
+	font-size: 1.2rem;
+	margin: 5px;
+}
+
+.btn-add {
+	padding: 10px;
+	font-size: 1.2rem;
+	background: linear-gradient(270deg, rgba(138, 138, 138, 0), rgba(161, 161, 161, 0.13));
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+	border: 1px solid rgba(255, 255, 255, 0.18);
+	box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.37);
+	border-radius: 10px;
+	margin-left: 10px;
+	cursor: pointer;
+	transition: all 0.2s;
+	color: white;
+}
+
+.btn-add:hover {
+	background: linear-gradient(135deg, rgba(46, 46, 46, 0.062), rgba(0, 0, 0, 0.089));
+	transform: scale(1.2);
+}
+
+.container {
+	width: 90%;
+	margin: auto;
+}
+
+ul {
+	margin-top: 50px;
+}
+
+li {
+	background: linear-gradient(90deg, rgba(52, 175, 224, 1) 0%, rgba(87, 199, 133, 1) 52%, rgba(237, 221, 83, 1) 100%);
+	color: white;
+	border-radius: 10px;
+	margin-bottom: 5px;
+	padding: 15px 40px;
+	font-size: 1.1rem;
+	position: relative;
+}
+
+li:hover {
+	background: linear-gradient(90deg, rgb(48, 162, 207) 0%, rgb(76, 175, 118) 52%, rgb(214, 200, 75) 100%);
+}
+
+.close {
+	position: absolute;
+	right: 20px;
+	top: 10px;
+	border-radius: 5px;
+	padding: 5px 7px;
+	color: rgb(226, 111, 111);
+	cursor: pointer;
+}
+
+.close:hover {
+	background-color: rgba(226, 111, 111, 0.253);
+	color: rgb(226, 111, 111);
+}
+
+.msg {
+	position: absolute;
+	top: 20px;
+	left: 20px;
+	padding: 10px 20px;
+	border-radius: 10px;
+	color: #fff;
+	font-weight: bold;
+	font-size: 16px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+	transition: opacity 0.3s ease;
+	z-index: 100;
+}
+
+.hidden {
+	display: none;
+}
